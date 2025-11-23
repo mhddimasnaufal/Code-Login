@@ -1,0 +1,66 @@
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.auth-container {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 800px;
+}
+
+.form-section {
+    padding: 1rem;
+}
+
+.btn-primary {
+    background: #2a5298;
+    border-color: #2a5298;
+    width: 100%;
+    padding: 10px;
+}
+
+.btn-success {
+    background: #27ae60;
+    border-color: #27ae60;
+    width: 100%;
+    padding: 10px;
+}
+
+.error-message {
+    background: #fee;
+    color: #c0392b;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    text-align: center;
+    border: 1px solid #f5c6cb;
+}
+
+.success-message {
+    background: #efe;
+    color: #27ae60;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    text-align: center;
+    border: 1px solid #c8e6c9;
+}
+
+.nav-tabs .nav-link.active {
+    background: #2a5298;
+    color: white;
+    border: none;
+}
+
+.nav-tabs .nav-link {
+    color: #2a5298;
+}
